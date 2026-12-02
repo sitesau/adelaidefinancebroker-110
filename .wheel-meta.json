@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1062,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-110",
+  "project": "finance-broker-adelaide-suburb-guide-4a7ceeddf3fe9a4f1afc82958c",
+  "parent_t1_ref": "adelaidefinancebroker-154",
+  "node_role": "feeder",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance broker adelaide suburb guide",
+  "intended_url": "http://finance-broker-adelaide-suburb-guide-4a7ceeddf3fe9a4f1afc82958c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "949c53d4c58bcb2f",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/finance-broker-adelaide-signs-you-need-9d7e77b75ccd70ac4b0e1512/",
+      "anchor": "Finance Broker Adelaide Signs You Need: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
